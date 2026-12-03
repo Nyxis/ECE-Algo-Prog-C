@@ -1,4 +1,4 @@
-#include "tp/calculatrice/run.c"
+#include "tp/structures/run.c"
 
 /**
  * Project entry point, execute each tp "run" fonction.
