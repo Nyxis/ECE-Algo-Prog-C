@@ -1,7 +1,3 @@
-//
-// Created by Admin on 12/3/2026.
-//
-
 #ifndef ECE_ALGO_RATIONNEL_H
 #define ECE_ALGO_RATIONNEL_H
 

@@ -1,28 +1,28 @@
 #include <stdio.h>
-
 #include "rationnel.h"
 
-NombreRationnel* construireNombreRationnel(){
+int main() {
+    NombreRationnel r1 = {0, 1};
+    NombreRationnel r2 = {0, 1};
 
-    NombreRationnel nb= {0, 0};
+    printf("Premiere fraction:\n");
+    printf("Numerateur : ");
+    scanf("%d", &r1.numerateur);
+    printf("Denominateur : ");
+    scanf("%d", &r1.denominateur);
+    afficherNombreRationnel(&r1);
 
-    printf("Numérateur : ");
-    scanf("%d", &nb.numerateur);
-    printf("\nDénominateur : ");
-    scanf("%d", &nb.denominateur);
+    printf("\n\nDeuxieme fraction:\n");
+    printf("Numerateur : ");
+    scanf("%d", &r2.numerateur);
+    printf("Denominateur : ");
+    scanf("%d", &r2.denominateur);
+    afficherNombreRationnel(&r2);
 
-    afficherNombreRationnel(&nb);
+    printf("\n");
+    multiplierNombreRationnel(&r1, &r2);
+    additionnerNombreRationnel(&r1, &r2);
+    printf("\n");
 
-    return &nb;
-}
-
-void afficherNombreRationnel(NombreRationnel* nombre){
-
-    printf("%d/%d", nombre -> numerateur, nombre -> denominateur);
-}
-
-NombreRationnel* multiplierNombreRationnel(NombreRationnel* a, NombreRationnel* b){
-}
-
-NombreRationnel* additionnerNombreRationnel(NombreRationnel* a, NombreRationnel* b){
+    return 0;
 }
