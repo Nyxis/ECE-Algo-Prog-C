@@ -1,8 +1,5 @@
-#include "tp/calculatrice/run.c"
+#include "tp/stucture/run.c"
 
-/**
- * Project entry point, execute each tp "run" fonction.
- */
 int main(int argc, char* argv[])
 {
     return run(argc, argv);
