@@ -1,8 +1,5 @@
-#include "./tp/structure/run.c"
+#include "tp/exercice1/nombre_rationnel.h"
 
-/**
- * Project entry point, execute each tp "run" fonction.
- */
 int main(int argc, char* argv[])
 {
     return run(argc, argv);
