@@ -6,3 +6,4 @@ add_executable(main main.c
         "tp/nombre rationnel/nombre rationnel.cpp"
         "tp/nombre rationnel/nombre rationnel.h"
         "tp/nombre rationnel/run.c.ixx")
+add_executable(ex2 tp/structure/run.c)
