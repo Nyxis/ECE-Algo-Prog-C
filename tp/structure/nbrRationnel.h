@@ -7,10 +7,12 @@
 typedef struct {
     int Num;
     int Den;
-} nbrRationnel;
+}
+nbrRationnel;
 nbrRationnel construirenbrRationnel();
+int scannbrRationnel(nbrRationnel* nbr);
 void affichnbrRationnel(nbrRationnel* nbr);
-nbrRationnel* multinbrRationnel(nbrRationnel* a, nbrRationnel* b);
-nbrRationnel* addnbrRationnel(nbrRationnel* a, nbrRationnel* b);
+nbrRationnel multinbrRationnel(nbrRationnel* a, nbrRationnel* b);
+nbrRationnel addnbrRationnel(nbrRationnel* a, nbrRationnel* b);
 
 #endif
