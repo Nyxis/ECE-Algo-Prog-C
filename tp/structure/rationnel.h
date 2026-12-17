@@ -6,12 +6,12 @@ typedef struct {
     int denominateur;
 } NombreRationnel;
 
-NombreRationnel* construireNombreRationnel();
+void saisirNombreRationnel(NombreRationnel *nombre);
 
-void afficherNombreRationnel(NombreRationnel* nombre);
+void afficherNombreRationnel(NombreRationnel *nombre);
 
-NombreRationnel* multiplierNombreRationnel(NombreRationnel* a, NombreRationnel* b);
+void multiplierNombreRationnel(NombreRationnel *a, NombreRationnel *b);
 
-NombreRationnel* additionnerNombreRationnel(NombreRationnel* a, NombreRationnel* b);
+void additionnerNombreRationnel(NombreRationnel *a, NombreRationnel *b);
 
-#endif //ECE_ALGO_RATIONNEL_H
+#endif // ECE_ALGO_RATIONNEL_H

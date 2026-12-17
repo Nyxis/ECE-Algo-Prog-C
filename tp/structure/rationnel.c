@@ -1,30 +1,30 @@
 #include <stdio.h>
 #include "rationnel.h"
 
-NombreRationnel* construireNombreRationnel() {
-    NombreRationnel nb = {0, 0};
+void saisirNombreRationnel(NombreRationnel *nombre) {
 
     printf("Numerateur : ");
-    scanf("%d", &nb.numerateur);
+    scanf("%d", &nombre->numerateur);
 
     printf("Denominateur : ");
-    scanf("%d", &nb.denominateur);
-
-    afficherNombreRationnel(&nb);
-
-    return 0;
+    scanf("%d", &nombre->denominateur);
 }
 
-void afficherNombreRationnel(NombreRationnel* nombre) {
-    printf("%d / %d", nombre -> numerateur, nombre -> denominateur);
+void afficherNombreRationnel(NombreRationnel *nombre) {
+
+    printf("%d / %d", nombre->numerateur, nombre->denominateur);
 }
 
-NombreRationnel* multiplierNombreRationnel(NombreRationnel* a, NombreRationnel* b) {
-    printf("\nMultiplier : %d/%d", a->numerateur * b->numerateur, a->denominateur * b->denominateur);
-    return 0;
+void multiplierNombreRationnel(NombreRationnel *a, NombreRationnel *b) {
+
+    printf("Multiplication : %d / %d\n",
+           a->numerateur * b->numerateur,
+           a->denominateur * b->denominateur);
 }
 
-NombreRationnel* additionnerNombreRationnel(NombreRationnel* a, NombreRationnel* b) {
-    printf("\nAddition : %d/%d", a->numerateur * b->denominateur + b->numerateur * a->denominateur, a->denominateur * b->denominateur);
-    return 0;
+void additionnerNombreRationnel(NombreRationnel *a, NombreRationnel *b) {
+
+    printf("Addition : %d / %d\n",
+           a->numerateur * b->denominateur + b->numerateur * a->denominateur,
+           a->denominateur * b->denominateur);
 }
