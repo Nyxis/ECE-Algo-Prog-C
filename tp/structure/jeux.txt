@@ -1,0 +1,4 @@
+courtisans,11,19,20
+flip7,9,18,20
+gtaVI,50,70,20
+gosux,15,25,20

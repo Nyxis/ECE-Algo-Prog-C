@@ -15,6 +15,13 @@ dénominateur = dénominateur1 * dénominateur2
 # Ex2
 
 Créez une structure IntCollection qui représente un tableau d'entiers.
-Dans le main, demandez à l'utilisateur de saisir des entiers pour l'ajouter au tableau.
-Créez ensuite une fonction qui affiche le tableau, en ommetant les valeurs vides.
+
+Dans le main, demandez à l'utilisateur de saisir des entiers pour l'ajouter à la IntCollection.
+
+Créez ensuite une fonction qui affiche la IntCollection, en ommetant les valeurs vides.
+
 Vous respecterez la structure de fonctions donnée en cours.
+
+# Ex 3
+
+Créez des fonctions qui effectuent la somme, la soustraction et la moyenne d'une IntCollection, puis utilisez les dans votre programme.
