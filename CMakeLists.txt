@@ -7,4 +7,5 @@ add_executable(main main.c
         tp/structure/run.c
         tp/IntCollect/Intcollect.h
         tp/IntCollect/IntCollect.c
-        tp/IntCollect/run.c)
+        tp/IntCollect/run.c
+)

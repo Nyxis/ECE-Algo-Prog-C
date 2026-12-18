@@ -30,4 +30,7 @@ int addToIntCollection(IntCollection *collect, int content);
  */
 void displayIntCollection(IntCollection *intCollection);
 
+/** mtn on créer une addition */
+int AddIntCollection(IntCollection *content, int add);
+int sousIntCollection(IntCollection *content, int sous);
 #endif /* INTCOLLECTION_H */

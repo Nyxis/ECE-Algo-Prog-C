@@ -40,3 +40,24 @@ void displayIntCollection(IntCollection *intCollection) {
         }
     }
 }
+    int AddIntCollection(IntCollection *collection, int add){
+    for (int i=0; i<TAB_SIZE; i++){
+        add=add + collection->content[i];
+    }
+        return add;
+    }
+
+int sousIntCollection(IntCollection *collection, int sous){
+    for (int i=0; i<TAB_SIZE; i++){
+        sous=sous - collection->content[i];
+    }
+    return sous;
+}
+
+int moyenIntCollection(IntCollection *collection, int moyen){
+    for (int i=0; i<TAB_SIZE; i++){
+        moyen=moyen + collection->content[i];
+    }
+    moyen=moyen/TAB_SIZE;
+    return moyen;
+}
